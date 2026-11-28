@@ -3,7 +3,7 @@
 Sistema de presença, pagamentos e rotina das aulas de ginástica.
 
 - **Marca:** Érica Messias · Professora de Educação Física · Vem pra Quadra
-- **Aulas:** quarta e sexta, 05:00 e 19:00
+- **Aulas:** quarta e sexta, 19:15
 - **Mensalidade padrão:** R$ 50,00
 - Dados salvos no navegador (`localStorage`). Nada é enviado para servidor.
 
