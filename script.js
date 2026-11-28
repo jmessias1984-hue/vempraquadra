@@ -1242,8 +1242,7 @@
 
       // Presentes hoje
       const hojeStr = hoje();
-      const manha = (db.presencas[hojeStr + '|05:00'] || []).length;
-      const noite = (db.presencas[hojeStr + '|19:00'] || []).length;
+      const noite = (db.presencas[hojeStr + '|19:15'] || []).length;
       document.getElementById('stat-hoje').textContent = manha + noite;
 
       // Pagamentos do mês atual
@@ -1258,13 +1257,11 @@
       document.getElementById('stat-pagos').textContent = pagos;
       document.getElementById('stat-pendentes').textContent = pendentes;
 
-      // Turmas fixas: quarta e sexta, às 05:00 e 19:00
+      // Turmas fixas: quarta e sexta, às 19:15
       const container = document.getElementById('proximas-aulas');
       const turmas = [
-        { chave: 'quarta-05:00', dia: 'Quarta-feira', hora: '05:00' },
-        { chave: 'quarta-19:00', dia: 'Quarta-feira', hora: '19:00' },
-        { chave: 'sexta-05:00', dia: 'Sexta-feira', hora: '05:00' },
-        { chave: 'sexta-19:00', dia: 'Sexta-feira', hora: '19:00' }
+        { chave: 'quarta-19:15', dia: 'Quarta-feira', hora: '19:15' },
+        { chave: 'sexta-19:15', dia: 'Sexta-feira', hora: '19:15' }
       ];
       container.innerHTML = `
         <div class="student-list">
